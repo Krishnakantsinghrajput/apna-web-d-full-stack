@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="/server">
+        <label for="Roll  no: ">Roll no: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="text" id="Roll  no" name="Roll  no"> <br><br>
+
+        <label for="Student name ">Student name: </label>
+        <input type="text" id="Roll  no" name="Roll  no" placeholder="First Name"> -<input type="text"
+            placeholder="Last Name">
+        <br><br>
+        <label for="father name">Father's Name:</label>
+        <input type="text" id="father name" name="father name"> <br><br>
+        <label for="date">Date of birth:</label>
+        <input type="date" id="date" name="date">
+        <br><br>
+
+        <label for="number"> Mobile no:</label>
+        <input type="number" size="2px"> <input type="text"> <br> <br>
+        <label for="email"> Email id: </label>
+        <input type="text" name="email" id="email">
+
+
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="text">
+
+        <br><br> <label for="gender">Gender</label>
+
+        <input type="radio" name="gender" id="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender">
+
+        <label for="female">Female</label> <br>
+        <br>
+
+
+        <label for="department"> Department:</label>
+        <input type="checkbox" name="course">
+        <label for="course"> CSE</label>
+        <input type="checkbox" name="course">
+        <label for="course"> IT</label>
+        <input type="checkbox" name="course3" id="ece">
+        <label for="course"> ECE</label>
+        <input type="checkbox" name="course" id="Civil">
+        <label for="course"> Civil</label>
+        <input type="checkbox" name="course" id="Mech">
+        <label for="course"> Mech</label>
+        <br>
+        Course:
+        <select name="course" id="course">
+            <option value="">---------------select Current Course's----------------</option>
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="mech">MECH</option>
+            <option value="ba">BA</option>
+            <option value="bsc">BSC</option>
+            <option value="bca">BCA</option>
+            <option value="mca">MCA</option>
+            <option value="b.com">B>COM</option>
+        </select>
+        <br><br>
+        <label for="student file ">Student photo :</label>
+        <input type="file" name="student file" id="student file"> <br><br>
+
+        <label for="add ">City :</label>
+        <input type="text" name="add" id="add"> <br><br>
+
+
+        Address: <textarea name="add1" id="add1" rows="3" cols="30"></textarea>
+        <br>
+
+        <button>register</button>
+
+    </form>
+
+</body>
+
+</html>

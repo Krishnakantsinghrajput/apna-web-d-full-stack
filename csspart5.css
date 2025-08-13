@@ -1,0 +1,30 @@
+#parent{
+    height: 400px;
+    width: 400px;
+    border: 5px solid rgb(81, 189, 73);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  
+   
+    
+}
+
+.child{
+    margin-top: 15px;
+    height: 100px;
+    width: 100px;
+    border: 5px solid black;
+  
+    flex-direction: row;
+    text-align: center;
+    font-size: 50PX;
+    border-radius: 10px 10px 10px 10px;
+    background-color: rgb(127, 140, 140);
+   
+}
+
+.child:hover{
+    background-color: blueviolet;
+    box-shadow:2px;
+}

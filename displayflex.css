@@ -1,0 +1,37 @@
+#container{
+    height: 400px;
+    width: 500px;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex ;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    justify-content: space-around;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        flex-wrap: wrap-reverse ;
+        align-items: baseline;
+        align-content: center;
+        align-content: baseline;
+       
+     
+     
+    background-color: azure;
+}
+
+h3{
+    text-align: center;
+}
+
+#green{
+    align-self:self-end;
+    flex-basis: 1000px;
+}
+
+#container div{
+    height: 100px;
+    width: 90px;
+    text-align: center;
+    font-size: 1.5em;
+    color: white;
+}

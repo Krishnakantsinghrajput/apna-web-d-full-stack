@@ -1,0 +1,14 @@
+h1{
+    font-family: league spartan;
+    color: #ffa511;
+    text-align: center;
+    text-size:55px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.5*normal;
+    text-transform: uppercase;
+   /* text-decoration: underline;
+   text-decoration-style: double;
+   text-decoration-color: skyblue; */
+   text-decoration: teal double underline;
+}

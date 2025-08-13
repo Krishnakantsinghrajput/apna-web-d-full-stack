@@ -1,0 +1,60 @@
+.box{
+     height: 100px;
+     width: 300px;
+     background-color: pink;
+     animation-name:fontAnimation;
+     animation-duration: 2s;
+     animation-timing-function:ease-in;
+     animation-delay: 0;
+
+     animation-iteration-count:infinite;
+     animation-direction: normal;
+
+
+      animation-name:coloranimate;
+     animation-duration: 3s;
+     animation-timing-function:ease-in;
+     animation-delay: 0;
+
+     animation-iteration-count:infinite;
+     animation-direction: normal;
+}
+
+
+@keyframes fontAnimation{
+    from{
+      
+    }
+
+    to{
+        font-size:40px;
+    }
+
+}
+
+@keyframes coloranimate{
+    0%{
+         background-color: aqua;
+           font-size: 20px;
+    }
+
+30%{
+         background-color: coral;
+          font-size:40px;
+    }
+
+    60%{
+        background-color: red;
+        font-size: 50px;
+    }
+
+    80%{
+        background-color: blue;
+        font-size: 55px;
+    }
+
+    100%{
+        background-color: chartreuse;
+        font-size: 60px;
+    }
+}

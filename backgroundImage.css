@@ -1,0 +1,9 @@
+div{
+    height:  200px;
+    width: full display;
+    background-color: rgb(32, 227, 162);
+    margin: 10px auto;
+    background-image: url("image.png");
+    background-size:cover;
+    color: white;
+}

@@ -1,0 +1,33 @@
+#outer{
+    height: 200px ;
+    width: 100%;
+    border:  2px solid black;
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    justify-content: space-around;
+ 
+    
+}
+
+ .div1{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+   margin: 0 10px;
+   text-align: center;
+   line-height: 60px;
+ 
+   
+     
+
+ }
+
+ .div1:hover{
+    background-color: rgb(0, 255, 72);
+ }
+ 
+
+
+  
+ 

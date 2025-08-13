@@ -1,0 +1,43 @@
+.container{
+    height: 300px;
+    width: 600px;
+    background-color: black;
+    display: grid;
+  grid-template-columns: repeat(5,1fr);
+    grid-template-rows: repeat(6,1fr);
+    row-gap: 10px;
+    column-gap: 10px;  
+}
+
+.item
+{
+    height: 50px;
+    width: 100px;
+    background-color: greenyellow;
+    border: 2px solid black;
+    text-align: center;
+   
+  
+}
+
+/* .container1{
+    height: 300px;
+    width: 600px;
+    background-color: black;
+    display: grid;
+   grid-template-columns: auto auto auto auto  auto;
+} */
+
+.item1
+{
+    height: 50px;
+    width: 100px;
+    background-color: greenyellow;
+    border: 2px solid black;
+    text-align: center;
+}
+ 
+.one{
+    grid-row: 1/6;
+    grid-column: 1/4;
+}

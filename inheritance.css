@@ -1,0 +1,21 @@
+div{
+    background-color: yellow;
+}
+
+/* form{
+    background-color: red;
+} */
+
+button{
+  background-color: inherit;
+}
+input{
+    background-color: inherit;
+}
+h1::first-letter{
+    color: red;
+}
+
+button:hover{
+    background-color: red;
+}

@@ -1,0 +1,44 @@
+.face{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(249, 166, 12);
+    border-radius: 50%;
+}
+
+.lefteye,.righteye{
+    height: 25px;
+    width: 25px;
+    display: inline-block;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    position: absolute;
+    top: 60px;
+    left: 60px;
+}
+.righteye{
+    left: 120px;
+}
+
+.eye1,.eye2{
+    height: 15px;
+    width: 15px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 7px;
+    left: 7px;
+}
+
+.mouth{
+      height: 40px;
+    width: 80px;
+    background-color: rgb(255, 0,0);
+ position: absolute;
+ top: 110px;
+ left: 60px;
+      border-bottom-left-radius: 100px;
+      border-bottom-right-radius: 100px;
+  
+   
+
+}
